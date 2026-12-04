@@ -39,8 +39,7 @@
 }
 %end
 
-// Optional quick access from the home tab remains available for users who
-// enable it in SCInsta settings.
+// Long-press the Home tab for quick access to SCInsta settings.
 %hook IGTabBarButton
 - (void)didMoveToSuperview {
     %orig;

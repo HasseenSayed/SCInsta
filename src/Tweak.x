@@ -38,6 +38,7 @@ BOOL dmVisualMsgsViewedButtonEnabled = false;
         @"reels_tap_control": @"default",
         @"nav_icon_ordering": @"default",
         @"swipe_nav_tabs": @"default",
+        @"settings_shortcut": @(YES),
         @"enable_notes_customization": @(YES),
         @"custom_note_themes": @(YES),
         @"disable_auto_unmuting_reels": @(YES),
