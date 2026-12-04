@@ -50,9 +50,6 @@
 @interface IGProfileMenuSheetViewController :  IGViewController
 @end
 
-@interface IGProfileViewController : UIViewController
-@end
-
 @interface IGTabBar: UIView
 @end
 
@@ -323,6 +320,7 @@
 @end
 
 @interface IGBadgedNavigationButton : UIView
+- (void)addLongPressGestureRecognizer; // new
 @end
 
 @interface IGSearchBar : UIView
